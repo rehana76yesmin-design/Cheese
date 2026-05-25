@@ -1,0 +1,6 @@
+{
+  "name": "Horais Dine",
+  "description": "Cheese Bees under Horais Dine — An ultra-modern black and gold luxury cheese dining lounge featuring small-batch artisanal Swiss raclettes, gourmet honeycombs, and premium Volcano burgers.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
